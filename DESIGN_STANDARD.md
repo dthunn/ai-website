@@ -2,7 +2,6 @@
 ### 3 AM in Tokyo — Static Site
 *Version 2.0*
  
----
  
 ## Governing Principle
  
