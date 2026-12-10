@@ -15,7 +15,6 @@ All colours are CSS custom properties on `:root`. No colour value is hardcoded i
  
 ```css
 :root {
-  /* Backgrounds — three steps from void to surface */
   --void:      #06080f;   /* Primary page background. Deepest near-black. */
   --asphalt:   #0d1117;   /* Mid-layer background. Used in section alternation. */
   --wet-stone: #141820;   /* Lifted surface for cards and hover states. */
